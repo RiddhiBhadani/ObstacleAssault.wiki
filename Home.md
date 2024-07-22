@@ -1,6 +1,5 @@
-### Project Documentation: Obstacle Assault
+### Obstacle Assault
 
-**Project Name:** Obstacle Assault  
 **Game Engine:** Unreal Engine 5  
 **Language and IDE:** C++ using Visual Studio Code
 
@@ -29,7 +28,3 @@ Game Mode customization enables developers to fine-tune level-specific parameter
 #### Conclusion
 
 Obstacle Assault combines thrilling gameplay mechanics with advanced Unreal Engine 5 capabilities to deliver an immersive and challenging experience. With its dynamic obstacles, strategic gameplay, and customizable elements, the game promises to captivate players as they navigate through a perilous journey towards the ultimate goal of the sacred temple.
-
----
-
-This documentation provides a structured overview of the Obstacle Assault project, outlining its gameplay dynamics, key features, and technical implementation details essential for development and understanding.
